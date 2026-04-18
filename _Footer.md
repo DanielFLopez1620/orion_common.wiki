@@ -1,6 +1,6 @@
 ---
 
-🤖 2025 ORION (**O**pen-source **R**obot for **I**nteraction **O**bjectives and **N**avigation) Team · [GitHub](https://github.com/Tesis-ORION/orion_common)
+🤖 2025 ORION (**O**pen-source **R**obot for **I**nteraction **O**bjectives and **N**avigation) Team · [GitHub](https://github.com/DanielFLopez1620/orion_common)
 
 📋 **Members:**
 - [DanielFLopez1620](https://github.com/DanielFLopez1620)
@@ -9,6 +9,6 @@
 
 📕 [License: BSD-3-Clause](https://opensource.org/license/bsd-3-clause)
 
-📝 Any recommendations? [Open an Issue](https://github.com/Tesis-ORION/orion_common/issues)
+📝 Any recommendations? [Open an Issue](https://github.com/DanielFLopez1620/orion_common/issues)
 
 📅 Latest doc version: **V0.4.1** · Updated: **May 2025**
