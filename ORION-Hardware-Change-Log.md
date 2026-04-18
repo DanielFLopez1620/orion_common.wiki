@@ -4,7 +4,24 @@ The ORION hardware manifest a different versioning from the software and the pac
 
 According to this, let's present the ORION Change Log.
 
-## Version 0.x.x
+## Index
+
+- [Thesis Phase Development](#thesis-phase-development)
+  - [Version 0.x.x](#version-0xx)
+  - [Version 1.x.x](#version-1xx)
+- [Forked Reborn Version](#forked-reborn-version)
+- [Additional Resources](#additional-resources)
+  - [The original thesis team](#the-original-thesis-team)
+  - [More about the project](#more-about-the-project)
+  - [Notes](#notes)
+
+---
+
+## Thesis Phase Development
+
+This correspond to the work during the thesis development, which was encapsulated in this fork as the [Mintaka Release](https://github.com/DanielFLopez1620/orion_common/releases/tag/v1.0) which are the developments previous to the fork meade.
+
+### Version 0.x.x
 
 Oriented to the early development of the concept/idea of the robot. Shown as follows:
 
@@ -35,7 +52,7 @@ Oriented to the early development of the concept/idea of the robot. Shown as fol
 
 ![cardboard_final](https://github.com/DanielFLopez1620/orion_common/blob/main/docs/memory/22.jpg)
 
-## Version 1.x.x
+### Version 1.x.x
 
 The real development of a functional robot with ROS 2 Jazzy, oriented to description, simulation, control and description.
 
@@ -134,16 +151,25 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
   - **1.6.3:** Added microphone and CORAL for HRI applications, and tested energy consumption.
   - **1.6.4:** Changed battery stack after discovery bad behavior with the batteries.
   - **1.6.5:** Exploring additions to the stack in case of bad batteries.
+- **1.7.x:** Demo versions oriented to some events mentioned below.
+  - **1.7.1:** Fixed version oriented to improvement sof controller and updates after updates in the ROS 2 Control management of multi-threading.
+  - **1.7.2:** Version oriented to minor updates for a small demo at the Pontificia Universidad Javeriana.
+  - **1.7.3:** Showcase version displayed at the ROS MeetUp Bogotá 2025.
 
-### Additional resources
+## Forked Reborn Version
 
-### The team
+Stay tunned for more, as this will cover an improvement series to the ORION robot.
+
+## Additional resources
+
+### The original thesis team
 
 ![team_and_robots](https://github.com/DanielFLopez1620/orion_common/blob/main/docs/readmes/the_team.jpg)
 
 ### More about the project
 
 ![poster_and_robots](https://github.com/DanielFLopez1620/orion_common/blob/main/docs/readmes/robots_and_poster.jpg)
+
 ### Notes
 
-- The current versioning of the robot hardware covers from January 24th to Jun 11th.
+- The current versioning of the robot hardware covers from January 24th to Nov 07th.

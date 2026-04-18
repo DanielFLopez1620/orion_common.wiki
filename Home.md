@@ -7,6 +7,17 @@ ORION combines multiple technologies like ROS 2, **GZ Sim**, **µ-ROS**, **Compu
 
 ---
 
+## 📋 Index
+
+- [About this Wiki](#about-this-wiki)
+- [orion\_common – Core System Functionality](#orion_common--core-system-functionality)
+- [Other Project Tools](#other-project-tools)
+- [Where to Start?](#where-to-start)
+
+---
+
+<a id="about-this-wiki"></a>
+
 ## 🗂️ About this Wiki
 
 This wiki is designed to guide you through the **construction**, **versioning**, **deployment**, and **customization** of ORION.  
@@ -15,6 +26,8 @@ Here you'll find technical information, step-by-step guides, simulations, open h
 > Whether you're looking to simulate, build the robot, or expand it with your own modules — this is the place to start.
 
 ---
+
+<a id="orion_common--core-system-functionality"></a>
 
 ## 🧠 [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/control_dev) – Core System Functionality
 
@@ -35,6 +48,8 @@ This repository includes the essential packages that allow ORION to operate in b
 
 ---
 
+<a id="other-project-tools"></a>
+
 ## 🧰 Other Project Tools
 
 In addition to the core system, ORION integrates supplementary tools that extend its capabilities in HRI, mapping, navigation, and multimodal communication.
@@ -54,6 +69,8 @@ In addition to the core system, ORION integrates supplementary tools that extend
 > 🚀 These modules can be used independently or integrated with [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/control_dev) to equip ORION with advanced perception and communication abilities.
 
 ---
+
+<a id="where-to-start"></a>
 
 ## 🧭 Where to Start?
 
