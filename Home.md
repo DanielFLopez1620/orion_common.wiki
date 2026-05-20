@@ -29,20 +29,21 @@ Here you'll find technical information, step-by-step guides, simulations, open h
 
 <a id="orion_common--core-system-functionality"></a>
 
-## 🧠 [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/control_dev) – Core System Functionality
+## 🧠 [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/main) – Core System Functionality
 
 This repository includes the essential packages that allow ORION to operate in both simulation and real hardware environments.
 
 | 📦 Package               | Description                                                                                                    |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------- |
-| [orion](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion)             | Meta-package that groups the core packages to simplify compilation and deployment.                              |
-| [orion_assets](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_assets)             | Directory that contains the original FreeCAD model files of there robot, and the manufacturing files for 3D print and laser cut                              |
-| [orion_base](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_base)       | Main node for the robot base: includes odometry logic, differential control, and `tf` publishing.               |
-| [orion_bringup](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_bringup)     | Scripts and launch files to start the robot in simulation or on real hardware with a single command.            |
-| [orion_control](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_control)     | Integration with [ros2_control](https://control.ros.org/) and custom drivers for motors and actuators.          |
-| [orion_description](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_description) | URDF/XACRO robot models, sensors, frames, meshes, and `robot_state_publisher` definitions.                      |
-| [orion_docker](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_docker)      | Dockerfiles and scripts to build ready-to-run Docker containers using DevContainers.                            |
-| [orion_utils_py](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_utils_py)    | Auxiliary Python tools: configuration management, visualization, and useful calculations.                       |
+| [orion](https://github.com/DanielFLopez1620/orion_common/tree/main/orion)             | Meta-package that groups the core packages to simplify compilation and deployment.                              |
+| [orion_assets](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_assets)             | Directory that contains the original FreeCAD model files of the robot, and the manufacturing files for 3D print and laser cut                              |
+| [orion_base](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_base)       | Main node for the robot base: includes odometry logic, differential control, and `tf` publishing.               |
+| [orion_bringup](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_bringup)     | Scripts and launch files to start the robot in simulation or on real hardware with a single command.            |
+| [orion_control](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_control)     | Integration with [ros2_control](https://control.ros.org/) and custom drivers for motors and actuators.          |
+| [orion_description](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_description) | URDF/XACRO robot models, sensors, frames, meshes, and `robot_state_publisher` definitions.                      |
+| [orion_docker](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_docker)      | Dockerfiles and scripts to build ready-to-run Docker containers using DevContainers.                            |
+| [orion_utils_py](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_utils_py)    | Auxiliary Python tools: configuration management, visualization, and useful calculations.                       |
+| [orion_utils_cpp](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_utils_cpp)   | C++ mirror of `orion_utils_py`: standalone ROS 2 nodes for demos, diagnostics, and testing.                    |
 
 > ⚙️ This repository is the functional heart of ORION. If you're getting started, we recommend cloning it first and exploring each of its packages.
 
@@ -57,16 +58,15 @@ In addition to the core system, ORION integrates supplementary tools that extend
 | 📦 Repository             | Description                                                                                                                                                  |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | [emotion_detector](https://github.com/Tesis-ORION/emotion_detector)    | Real-time emotion detection module using CV and CNNs. Enables the robot to adapt its behavior based on perceived emotions.              |
-| [orion_chat](https://github.com/Tesis-ORION/orion_chat)          | Integration of STT (speech-to-text), TTS (text-to-speech), and AI models to allow natural conversations with users.                                 |
-| [orion_tools](https://github.com/Tesis-ORION/orion_tools/tree/dev)         | Toolset and configurations for navigation (`nav2`), SLAM (`slam_toolbox`, `cartographer`), and teleoperation via keyboard or joystick.              |
+| [orion_tools](https://github.com/DanielFLopez1620/orion_tools/tree/main)         | Toolset and configurations for navigation (`nav2`), SLAM (`slam_toolbox`, `cartographer`), and teleoperation via keyboard or joystick.              |
 | [orion_web_interface](https://github.com/Tesis-ORION/orion_web_interface) | Web interface for monitoring, visualization, and remote control of the robot via WebSockets.                                                         |
 | [audio_messages](https://github.com/Tesis-ORION/audio_messages)     | Custom ROS 2 message types for transmitting text and audio within the system, mainly related with ORION chat applications.                                                                        |
-| [depth_ydlidar_os30a](https://github.com/Tesis-ORION/Depth_ydlidar_os30a) | Driver and configuration for the OS30A LIDAR, for depth image and cloud points..                                                      |
+| [depth_ydlidar_os30a](https://github.com/Tesis-ORION/Depth_ydlidar_os30a) | Driver and configuration for the OS30A LIDAR, for depth image and cloud points.                                                      |
 | [depth_maixsense](https://github.com/Tesis-ORION/depth_maixsense_a010)     | Node for the MaixSense A010 camera, compatible with ROS 2 to capture depth video.                                                            |
 | [depth_orbbec_astra](https://github.com/Tesis-ORION/depth_orbbec_astra)  | Driver for the Orbbec Astra S camera, ROS 2 Jazzy-compatible to get RGBD videos.                                                  |
-| [orion_gz](https://github.com/Tesis-ORION/orion_gz/tree/dev)                      | GZ Sim configuration and model for using ORION in simulation when you do not have the real robot.                                |
+| [orion_gz](https://github.com/DanielFLopez1620/orion_gz/tree/main)                      | GZ Sim configuration and model for using ORION in simulation when you do not have the real robot.                                |
 
-> 🚀 These modules can be used independently or integrated with [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/control_dev) to equip ORION with advanced perception and communication abilities.
+> 🚀 These modules can be used independently or integrated with [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/main) to equip ORION with advanced perception and communication abilities.
 
 ---
 
@@ -74,9 +74,9 @@ In addition to the core system, ORION integrates supplementary tools that extend
 
 ## 🧭 Where to Start?
 
-1. 👉 Check the [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/control_dev) section to learn the fundamentals.
+1. 👉 Check the [orion_common](https://github.com/DanielFLopez1620/orion_common/tree/main) section to learn the fundamentals.
 2. 👉 Review the hardware in the [build wiki](https://github.com/DanielFLopez1620/orion_common/wiki/Building-your-own-ORION-robot) to assemble your ORION.
-3. 👉 Use [orion_bringup](https://github.com/DanielFLopez1620/orion_common/tree/control_dev/orion_bringup) to launch the real robot or use [orion_gz](https://github.com/Tesis-ORION/orion_gz/tree/dev) to try the simulation.
+3. 👉 Use [orion_bringup](https://github.com/DanielFLopez1620/orion_common/tree/main/orion_bringup) to launch the real robot or use [orion_gz](https://github.com/DanielFLopez1620/orion_gz/tree/main) to try the simulation.
 4. 👉 Explore the additional packages based on your interests (SLAM, voice, emotions…).
 
 ---

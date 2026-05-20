@@ -158,7 +158,7 @@ The real development of a functional robot with ROS 2 Jazzy, oriented to descrip
 
 ## Forked Reborn Version
 
-Stay tunned for more, as this will cover an improvement series to the ORION robot.
+Stay tuned for more, as this will cover an improvement series to the ORION robot.
 
 ## Additional resources
 
@@ -172,4 +172,4 @@ Stay tunned for more, as this will cover an improvement series to the ORION robo
 
 ### Notes
 
-- The current versioning of the robot hardware covers from January 24th to Nov 07th.
+- The thesis-phase hardware versioning covers from January 24th to November 7th, 2024.

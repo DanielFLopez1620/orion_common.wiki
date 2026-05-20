@@ -1,6 +1,6 @@
 # Modifications of newer versions of ORION
 
-This Wiki page is oriented for compiling some changes that can be made to version 1.3.2 in order to improve the development, construction and energy capacities of the robot. Currently, under the changes made for later versions. Currently, based on the 1.6.3.
+This Wiki page is oriented for compiling some changes that can be made to version 1.3.2 in order to improve the development, construction and energy capacities of the robot. Currently, under the changes made for later versions, based on 1.8.x.
 
 ## Index
 
@@ -55,7 +55,7 @@ Follow the next steps:
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 05</b>
-  <p>Prepare you soldering iron and a copper tap to remove the thin.</p>
+  <p>Prepare your soldering iron and a copper tap to remove the thin.</p>
   <img src="https://github.com/DanielFLopez1620/orion_common/blob/main/docs/V1.5.1_com/A005.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -65,7 +65,7 @@ Follow the next steps:
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 07</b>
-  <p>By using the soldering iron and the copper tape, remove all the connections of the BMS, thsi is going to be used when building the module again.</p>
+  <p>By using the soldering iron and the copper tape, remove all the connections of the BMS, this is going to be used when building the module again.</p>
   <img src="https://github.com/DanielFLopez1620/orion_common/blob/main/docs/V1.5.1_com/A007.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
@@ -105,7 +105,7 @@ Go to [Index](#index).
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">
   <b>Step 6</b>
-  <p>Prepare cable that allows a curret flow of more that 5A, and also keep near your tools to weld.</p>
+  <p>Prepare cable that allows a current flow of more than 5A, and also keep near your tools to weld.</p>
   <img src="https://github.com/DanielFLopez1620/orion_common/blob/main/docs/V1.5.1_com/A014.jpg" width="400"/><br/>
 </div>
 <div style="display: inline-block; text-align: center; margin: 10px;">

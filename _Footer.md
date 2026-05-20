@@ -15,4 +15,4 @@
 
 📝 Any recommendations? [Open an Issue](https://github.com/DanielFLopez1620/orion_common/issues)
 
-📅 Latest doc version: **V0.4.1** · Updated: **April 2026**
+📅 Latest doc version: **V1.8.3** · Updated: **May 2026**
