@@ -2,6 +2,8 @@
 
 This page is the central reference for diagnosing problems across the full ORION stack. Issues are grouped by subsystem in priority order. For sensor-specific problems, see [Sensors & Modules](Sensors-and-Modules); for a deeper Docker reference, see [Docker Guide](Docker-Guide).
 
+Also, you can explore each package README, to explore configs and specific troubleshooting items.
+
 ---
 
 ## 📋 Index

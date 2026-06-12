@@ -162,13 +162,10 @@ This phase begins after the Mintaka Release (thesis handoff) and covers the cont
 
 ### Version 1.8.x
 
-- **1.8.0:** Control improvements on µ-ROS and hardware interface. Modifications to the ESP32 #1 firmware and the `ros2_control` hardware interface in `orion_control`, with parameter tuning in `orion_description` for better time and command response on PIDs, differential drive, and forward controllers. Alongside this, the G-Mov pan/tilt module was physically assembled and integrated into the robot, introducing the RPi Camera OV5647 on a servo-driven mount and the MPU6050 IMU. Structural refinements and cable management improvements were made to accommodate the new components.
-- **1.8.1:** Introduced a three-layer Docker architecture to standardize development and deployment:
-  - **`orion_base`:** Shared parent image with ROS 2 Jazzy and all common dependencies.
-  - **`orion_dev`:** Full development environment as a VS Code DevContainer, with GUI support and all ORION packages.
-  - **`orion_robot`:** Minimal deployment image for the RPi, managed via a `systemd` service for autostart on boot.
-- **1.8.2:** Parameter review and general fixes across `orion_control`, `orion_base`, and `orion_utils_py`, focused on improving robot performance and updating package structure. Developed in parallel with `orion_tools` to validate SLAM, navigation, and teleoperation workflows on the real robot. Included power supply and connector improvements after stress-testing with the full sensor stack.
-- **1.8.3** *(in progress):* Documentation sprint and stability fixes. Key changes include: adaptation to the LD19 driver's upstream migration of its SDK to a git submodule, structural reorganization of `docs/` utility scripts, addition of `orion_utils_cpp` as a C++ companion to `orion_utils_py`, retirement of `orion_chat`, and a full wiki refresh covering Software Architecture, Setup, Running ORION, Docker Guide, Sensors & Modules, and Troubleshooting.
+- **1.8.0:** Control improvements on µ-ROS and hardware interface, including PID tunning, fixing dangling reference and improving general structure. Also, including steps to use pi cam.
+- **1.8.1:** Introduced a three-layer Docker architecture to standardize development and deployment: base, dev and robot.
+- **1.8.2:** Parameter review and general fixes across `orion_control`, `orion_base`, and `orion_utils_py`, focused on improving robot performance and updating package structure.
+- **1.8.3** *:* Documentation sprint and stability fixes. Also, including mirror of the Python Utilities in C++ and unexpected fixes over base and control packages.
 
 ## Additional resources
 
