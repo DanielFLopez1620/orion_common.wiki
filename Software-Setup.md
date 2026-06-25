@@ -93,6 +93,13 @@ For full Docker details, see the [Docker Guide](Docker-Guide) wiki page or [`ori
 
 ### A2: 🔧 Native ROS 2 (Development / Modification)
 
+**Step 0 — 🔧 Install `colcon` (if not already present):**
+
+```bash
+sudo apt update
+sudo apt install python3-colcon-common-extensions -y
+```
+
 **Step 1 — 📁 Create your workspace:**
 
 ```bash
@@ -101,7 +108,7 @@ cd ~/ros2_ws
 colcon build
 ```
 
-**Step 2 — 📥 Clone `orion_common` and any camera drivers you need:**
+**Step 2 — 📥 Clone `orion_common`, camera drivers, and the LD19 LIDAR driver:**
 
 ```bash
 cd ~/ros2_ws/src
@@ -111,6 +118,11 @@ git clone https://github.com/DanielFLopez1620/orion_common.git
 git clone https://github.com/DanielFLopez1620/depth_maixsense_a010.git   # MaixSense A010
 git clone https://github.com/Tesis-ORION/Depth_ydlidar_os30a.git         # OS30A
 git clone https://github.com/Tesis-ORION/depth_orbbec_astra.git          # Orbbec Astra S
+
+# LD19 LIDAR driver — always use main branch (no per-distro branches exist).
+# The SDK is a git submodule: --recurse-submodules is mandatory.
+git clone --branch main --recurse-submodules \
+    https://github.com/Myzhar/ldrobot-lidar-ros2.git
 ```
 
 **Step 3 — 📦 Install dependencies:**
@@ -150,6 +162,15 @@ Your setup is ready if:
 ### B1: 🐳 Docker (Immediate Use)
 
 The `orion_robot` container is a minimal runtime image — no GUI, no simulation — designed to run directly on the RPi hardware.
+
+> ⚠️ **`-v /dev:/dev` is always required** when running the container — without it the container cannot access any peripheral (ESP32s, LIDAR, cameras), even when `g_mov:=false`. The systemd service installed by `setup_host.sh` includes it automatically. Always include it in manual `docker run` calls too.
+
+> 📷 **Pi Camera / G-Mov prerequisite:** if you plan to use `g_mov:=true`, you must build `camera_ros` on the host **before** building the robot image. This requires:
+> - ROS 2 Jazzy installed on the host (not just inside Docker)
+> - `colcon`: `sudo apt install python3-colcon-common-extensions -y`
+> - The RPi libcamera fork built and installed to `/usr/local`
+>
+> See `docs/cam/README.md` for the full step-by-step guide.
 
 **Step 1 — 📥 Clone the repository on the RPi:**
 

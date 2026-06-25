@@ -245,8 +245,11 @@ When the container starts, `entrypoint.sh` runs before the launch command. It so
 1. `/opt/ros/jazzy/setup.bash` — base ROS 2
 2. `/opt/microros_ws/install/setup.bash` — micro-ROS agent
 3. `/home/orion_user/ws/install/setup.bash` — ORION workspace
+4. `/home/orion_user/picam_ws/install/local_setup.bash` — `camera_ros` overlay (only if the mount exists; used when `g_mov:=true`)
 
-This is important for troubleshooting: if a node is not found at runtime, the issue is likely in one of these three sources, not in the launch file itself.
+This is important for troubleshooting: if a node is not found at runtime, the issue is likely in one of these four sources, not in the launch file itself.
+
+> ⚠️ **`-v /dev:/dev` is always required** in every `docker run` call — without it the container cannot access any peripheral (ESP32s, LIDAR, cameras), even when `g_mov:=false`. The systemd service installed by `setup_host.sh` already includes it.
 
 > 💡 For **interactive shells** inside the container, the environment is sourced from `.bashrc`. If you open a `docker exec` shell and micro-ROS tools are missing, source manually:
 >
