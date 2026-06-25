@@ -1,5 +1,7 @@
 # 🤖 ORION Project – Low-Cost Robot for Human-Robot Interaction in ROS 2
 
+![orion_hi](https://github.com/DanielFLopez1620/orion_common/blob/felipe/doc_and_for/1/docs/readmes/orion_hi_updated.gif)
+
 ![orion_welcome](https://github.com/DanielFLopez1620/orion_common/blob/main/docs/readmes/orion_hi.gif)
 
 Welcome to the **ORION** project wiki: a low-cost, modular, and extensible robot designed for **Human-Robot Interaction (HRI)** applications within the **ROS 2 Jazzy** ecosystem.  
