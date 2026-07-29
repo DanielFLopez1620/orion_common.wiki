@@ -198,6 +198,68 @@ Follow the same steps as [Route A – Native](#a2-native-ros-2-development--modi
 
 > 💡 On the RPi, only `orion_description`, `orion_control`, `orion_bringup`, and `orion_base` are needed. Simulation packages (`orion_gz`) are not required.
 
+#### 📦 Additional RPi packages
+
+A minimal ROS 2 Jazzy install (`ros-jazzy-ros-base`) is missing several packages that ORION requires. Install them explicitly:
+
+```bash
+sudo apt install -y \
+    ros-jazzy-ros2-control \
+    ros-jazzy-ros2-controllers \
+    ros-jazzy-controller-manager \
+    ros-jazzy-joint-state-broadcaster \
+    ros-jazzy-diff-drive-controller \
+    ros-jazzy-forward-command-controller \
+    python3-colcon-common-extensions
+```
+
+#### 🤖 micro-ROS agent
+
+The agent bridges the ESP32 µ-ROS nodes to ROS 2. Install via snap:
+
+```bash
+sudo snap install micro-ros-agent
+```
+
+If the snap is unavailable, build from source:
+
+```bash
+mkdir -p ~/microros_ws/src && cd ~/microros_ws
+git clone -b jazzy https://github.com/micro-ROS/micro_ros_setup.git src/micro_ros_setup
+source /opt/ros/jazzy/setup.bash
+colcon build --packages-select micro_ros_setup
+source install/setup.bash
+ros2 run micro_ros_setup create_agent_ws.sh
+ros2 run micro_ros_setup build_agent.sh
+```
+
+#### ⚙️ Hardware PWM (arm servos)
+
+The MG996R servo on GPIO12 requires hardware PWM. Add the overlay to the boot config and export the channel:
+
+```bash
+# Add once to /boot/firmware/config.txt, then reboot
+echo "dtoverlay=pwm,gpiopin=12,func=4" | sudo tee -a /boot/firmware/config.txt
+sudo reboot
+```
+
+After reboot, export the PWM channel so the servo node can access it without root:
+
+```bash
+echo 0 | sudo tee /sys/class/pwm/pwmchip0/export
+sudo chmod -R a+rw /sys/class/pwm/pwmchip0/
+```
+
+> ⚠️ The `chmod` must be re-applied after every reboot. Install `pwm-setup.service` from the repo to make it persistent — it runs once at boot before the bringup service:
+>
+> ```bash
+> sudo cp ~/ros2_ws/src/orion_common/orion_bringup/pwm-setup.service /etc/systemd/system/
+> sudo systemctl daemon-reload
+> sudo systemctl enable --now pwm-setup.service
+> ```
+>
+> For Docker, `setup_host.sh` generates and installs this service automatically.
+
 ---
 
 ### ⚡ ESP32 Setup
